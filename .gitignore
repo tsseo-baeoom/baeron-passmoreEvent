@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Temporary Figma reference exports and generation helpers
+design/

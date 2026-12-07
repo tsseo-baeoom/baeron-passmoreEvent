@@ -1,0 +1,155 @@
+/* Layout adjustments follow the Figma mobile canvas proportions. */
+[data-node-id="213:542"] > p:first-child,
+[data-node-id="213:429"] > p:first-child {
+  white-space: nowrap;
+  line-height: 1.2;
+}
+[data-node-id="213:542"] > p:first-child > span:last-child,
+[data-node-id="213:429"] > p:first-child > span:last-child {
+  display: none;
+}
+[data-name="board"] [data-name="Table"] {
+  align-items: stretch;
+}
+[data-name="board"] .comment-row {
+  width: 100%;
+  align-self: stretch;
+  align-items: stretch;
+}
+[data-name="board"] .comment-row > span {
+  display: flex;
+  align-items: center;
+}
+[data-name="board"] .comment-row > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.view [data-node-id="217:318"],
+.view [data-node-id="217:410"] {
+  height: auto;
+  min-height: min-content;
+  padding-bottom: 100px;
+  overflow: visible;
+}
+[data-name="notice"] [data-name="Location"] {
+  align-items: flex-start;
+}
+[data-name="notice"] [data-name="Location"] > p {
+  flex: 1;
+  min-width: 0;
+  white-space: normal;
+}
+[data-name="notice"] [data-name="Bullet"] {
+  margin-top: 0.55em;
+}
+[data-name="Reason Title Container"] {
+  width: auto;
+  max-width: 100%;
+}
+[data-name="Reason Title Container"] > p {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.25em;
+  width: auto;
+  white-space: nowrap;
+  line-height: 1.3;
+}
+[data-name="Reason Title Container"] > p > span {
+  white-space: nowrap;
+}
+body,
+body button,
+body textarea,
+body input,
+body select {
+  font-family: "Paperlogy", "Malgun Gothic", sans-serif;
+}
+@font-face {
+  font-family: "Paperlogy";
+  src: url("assets/fonts/Paperlogy-4Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+[data-name="Subtitle and Description"] {
+  font-family: "Paperlogy", "Malgun Gothic", sans-serif;
+}
+@font-face {
+  font-family: "Paperlogy";
+  src: url("assets/fonts/Paperlogy-6SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Paperlogy";
+  src: url("assets/fonts/Paperlogy-7Bold.woff2") format("woff2");
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+[data-name="s_title"] > p,
+.view p[style*="background-image:linear-gradient"] {
+  font-family: "Paperlogy", "Malgun Gothic", sans-serif;
+}
+[data-name="s_title"] > p {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  line-height: 1.2;
+  font-size: 20px;
+  letter-spacing: -0.6px;
+}
+[data-name="s_title"] > p > span {
+  font-size: inherit;
+  line-height: inherit;
+  white-space: nowrap;
+}
+[data-name="s_title"] > p > span:nth-child(2),
+[data-name="s_title"] > p > span:nth-child(3) { display: none; }
+[data-name="s_title"] > p > span:last-child { font-size: 24px; }
+@media (max-width: 767px) {
+  .mobile [data-name="s_title"] > p { font-size: calc(20 * var(--u)); gap: calc(6 * var(--u)); }
+  .mobile [data-name="s_title"] > p > span { font-size: inherit; }
+  .mobile [data-name="s_title"] > p > span:last-child { font-size: calc(24 * var(--u)); }
+  .mobile [data-name="s_title"] { padding-left: 0; padding-right: 0; }
+  .mobile [data-name="Event_01"] { height: auto; min-height: calc(2334 * var(--u)); }
+  .mobile [data-name="notice"] p { white-space: normal; }
+  .mobile [data-name="page number"] button { min-width: 36px; min-height: 44px; padding: 8px; }
+}
+button:disabled { opacity: .35; cursor: default; }
+textarea { border-radius: 0; }
+[data-name="Event_01"] a[data-name="CLASS033"],
+[data-name="Event_01"] a[data-course-link] {
+  --course-highlight: #c82538;
+  transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+[data-name="Event_01"] a[data-course-link] :is(p, span) {
+  transition: color 180ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-name="Event_01"] a[data-course-link]:hover {
+    background-color: var(--course-highlight);
+    box-shadow: 0 6px 16px rgb(158 24 43 / 22%);
+    transform: translateY(-3px);
+  }
+  [data-name="Event_01"] a[data-course-link]:hover :is(p, span) {
+    color: #fff;
+  }
+}
+[data-name="Event_01"] a[data-course-link]:is(:focus-visible, :active) {
+  background-color: var(--course-highlight);
+  box-shadow: 0 6px 16px rgb(158 24 43 / 22%);
+}
+[data-name="Event_01"] a[data-course-link]:is(:focus-visible, :active) :is(p, span) {
+  color: #fff;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-name="Event_01"] a[data-course-link],
+  [data-name="Event_01"] a[data-course-link] :is(p, span) { transition: none; }
+  [data-name="Event_01"] a[data-course-link]:hover { transform: none; }
+}
