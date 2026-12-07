@@ -129,7 +129,7 @@ textarea { border-radius: 0; }
 }
 [data-name="Event_01"] a[data-name="CLASS033"],
 [data-name="Event_01"] a[data-course-link] {
-  --course-highlight: #5f38ad;
+  --course-highlight: #482986;
   transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
 [data-name="Event_01"] a[data-course-link] :is(p, span) {
@@ -152,9 +152,35 @@ textarea { border-radius: 0; }
 [data-name="Event_01"] a[data-course-link]:is(:focus-visible, :active) :is(p, span) {
   color: #fff;
 }
+/* Shared feedback for action buttons and comment pagination. */
+a[data-name="Button"],
+a[data-name="button"],
+[data-name="page number"] button {
+  transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  a[data-name="Button"]:hover,
+  a[data-name="button"]:hover {
+    background-color: #482986;
+    box-shadow: 0 5px 14px rgb(48 27 88 / 24%);
+  }
+  [data-name="page number"] button:not(:disabled):hover {
+    background-color: #482986;
+    color: #fff !important;
+  }
+}
+a[data-name="Button"]:is(:focus-visible, :active),
+a[data-name="button"]:is(:focus-visible, :active),
+[data-name="page number"] button:not(:disabled):is(:focus-visible, :active) {
+  background-color: #482986;
+  color: #fff !important;
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   [data-name="Event_01"] a[data-course-link],
   [data-name="Event_01"] a[data-course-link] :is(p, span) { transition: none; }
   [data-name="Event_01"] a[data-course-link]:hover { transform: none; }
+  a[data-name="Button"],
+  a[data-name="button"],
+  [data-name="page number"] button { transition: none; }
 }
