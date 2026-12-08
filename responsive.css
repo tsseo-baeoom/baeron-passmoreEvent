@@ -1,5 +1,27 @@
 /* Layout adjustments follow the Figma mobile canvas proportions. */
 @media (max-width: 767px) {
+  .mobile [data-node-id="213:694"] {
+    height: auto;
+    min-height: calc(383 * var(--u));
+  }
+  .mobile [data-node-id="213:694"] [data-name="Reasons List"] {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: calc(10 * var(--u));
+  }
+  .mobile [data-node-id="213:695"] {
+    flex-wrap: nowrap;
+    gap: calc(16 * var(--u));
+  }
+  .mobile [data-node-id="213:703"] {
+    align-self: center;
+    margin: 0;
+    line-height: 0.8;
+  }
+}
+@media (max-width: 767px) {
   .mobile [data-node-id="139:2032"] {
     width: calc(394 * var(--u));
     white-space: pre-wrap;
