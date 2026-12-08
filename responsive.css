@@ -1,4 +1,80 @@
 /* Layout adjustments follow the Figma mobile canvas proportions. */
+@media (max-width: 767px) {
+  .mobile [data-node-id="139:2032"] {
+    width: calc(394 * var(--u));
+    white-space: pre-wrap;
+  }
+  .mobile [data-name="present"] {
+    height: calc(382 * var(--u));
+    padding-top: calc(84 * var(--u));
+  }
+}
+@font-face {
+  font-family: "Paperlogy";
+  src: url("assets/fonts/Paperlogy-3Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+.event-price-notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 199px;
+  padding: 30px 40px 40px;
+  background: url("assets/c1718.png") center / cover no-repeat;
+  color: #000;
+}
+.event-price-notice img {
+  width: 44px;
+  height: 49px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.event-price-notice p {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 1.5;
+  text-align: center;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 767px) {
+  /* Keep the full mobile page in document flow so the footer follows it. */
+  .mobile [data-name="Mobile Content"] {
+    position: relative;
+    inset: auto;
+    width: 100%;
+  }
+  .event-price-notice {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+    min-height: 150px;
+    height: auto;
+    gap: 12px;
+    padding: 28px 20px;
+  }
+  .event-price-notice img { width: 28px; height: auto; }
+  .event-price-notice p {
+    width: 100%;
+    max-width: 480px;
+    font-size: 18px;
+    line-height: 1.6;
+    white-space: normal;
+  }
+}
+[data-node-id="167:5863"],
+[data-node-id="217:288"] {
+  text-align: center;
+  line-height: 1.2;
+}
+[data-node-id="167:5863"] > span,
+[data-node-id="217:288"] > span {
+  display: block;
+}
 [data-node-id="213:542"] > p:first-child,
 [data-node-id="213:429"] > p:first-child {
   white-space: nowrap;
